@@ -39,7 +39,6 @@ cask "notion"                         # Note-taking and productivity
 cask "phpstorm"                       # PHP IDE
 cask "postman"                        # API development and testing
 cask "rectangle"                      # Window management
-cask "safeincloud-password-manager"   # Password manager
 cask "slack"                          # Team communication
 cask "visual-studio-code"             # Code editor
 cask "webstorm"                       # JavaScript IDE
