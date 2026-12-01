@@ -25,6 +25,7 @@ cask "claude-code"                    # Claude Code CLI
 cask "codex"                          # OpenAI Codex CLI
 cask "clipy"                          # Clipboard extension
 cask "coteditor"                      # Text editor for macOS
+cask "cursor"                         # AI code editor
 cask "cyberduck"                      # FTP/SFTP client
 cask "discord"                        # Voice and text chat
 cask "disk-diet"                      # Disk cleanup utility
