@@ -25,6 +25,7 @@ cask "claude-code"                    # Claude Code CLI
 cask "codex"                          # OpenAI Codex CLI
 cask "clipy"                          # Clipboard extension
 cask "coteditor"                      # Text editor for macOS
+cask "cursor"                         # AI code editor
 cask "cyberduck"                      # FTP/SFTP client
 cask "discord"                        # Voice and text chat
 cask "disk-diet"                      # Disk cleanup utility
@@ -38,7 +39,6 @@ cask "notion"                         # Note-taking and productivity
 cask "phpstorm"                       # PHP IDE
 cask "postman"                        # API development and testing
 cask "rectangle"                      # Window management
-cask "safeincloud-password-manager"   # Password manager
 cask "slack"                          # Team communication
 cask "visual-studio-code"             # Code editor
 cask "webstorm"                       # JavaScript IDE
